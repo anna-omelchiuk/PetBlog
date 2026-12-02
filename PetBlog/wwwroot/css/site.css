@@ -1,0 +1,118 @@
+html.light {
+    --bg: #f5f0fa; 
+    --card: #ffffff;
+    --text: #2d1f3d; 
+    --primary: #7b3fa0; 
+    --accent: #2e9e6a; 
+    --muted: #8a7a99;
+    --border: #d9c8e8;
+}
+
+html.dark {
+    --bg: #1b1325; 
+    --card: #2a1f38;
+    --text: #e9e1f2;
+    --primary: #b68ae0; 
+    --accent: #5fd39b; 
+    --muted: #a093b0;
+    --border: #3f2f52;
+}
+
+html, body {
+    margin: 0;
+    height: 100%;
+    background: var(--bg);
+    color: var(--text);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background: var(--primary);
+    color: #fff;
+    padding: 16px 24px;
+    border-bottom: 4px solid var(--accent);
+}
+
+    header h1 {
+        margin: 0 0 8px;
+        font-size: 24px;
+    }
+
+nav a {
+    color: #fff;
+    margin-right: 16px;
+    text-decoration: none;
+}
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 720px;
+    margin: 24px auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: var(--primary);
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--accent);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+    .card h3 {
+        margin-top: 0;
+        color: var(--primary);
+    }
+
+.date {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+label {
+    display: block;
+    margin: 8px 0;
+}
+
+input[type="radio"] {
+    accent-color: var(--accent);
+}
+
+button {
+    margin-top: 12px;
+    padding: 8px 20px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+    button:hover {
+        background: var(--primary);
+    }
+
+footer {
+    text-align: center;
+    padding: 16px;
+    color: var(--muted);
+    background: var(--card);
+    border-top: 1px solid var(--border);
+}

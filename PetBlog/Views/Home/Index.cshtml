@@ -1,0 +1,15 @@
+﻿@model List<News>
+@{
+    ViewData["Title"] = "Новини";
+}
+
+<h2>Останні записи</h2>
+
+@foreach (var item in Model)
+{
+    <article class="card">
+        <h3>@item.Title</h3>
+        <span class="date">@item.Date.ToString("dd.MM.yyyy")</span>
+        <p>@item.Text</p>
+    </article>
+}

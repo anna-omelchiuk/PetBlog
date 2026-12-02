@@ -1,0 +1,26 @@
+﻿@{
+    string theme = Context.Request.Cookies["theme"] ?? "light";
+}
+<!DOCTYPE html>
+<html lang="uk" class="@theme">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] – Блог про домашніх тварин</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <h1>Мій блог про тварин</h1>
+        <nav>
+            <a asp-controller="Home" asp-action="Index">Новини</a>
+            <a asp-controller="Home" asp-action="Settings">Налаштування читання</a>
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer>&copy; 2026 Блог про виховання домашніх тварин</footer>
+</body>
+</html>

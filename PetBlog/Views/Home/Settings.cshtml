@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Налаштування читання";
+    string theme = ViewBag.Theme;
+}
+
+<h2>Налаштування читання</h2>
+
+<form method="post" class="card">
+    <p>Оберіть спосіб читання блогу:</p>
+
+    <label>
+        <input type="radio" name="theme" value="light" @(theme == "light" ? "checked" : "") />
+        Світла тема
+    </label>
+
+    <label>
+        <input type="radio" name="theme" value="dark" @(theme == "dark" ? "checked" : "") />
+        Темна тема
+    </label>
+
+    <button type="submit">Зберегти</button>
+</form>
